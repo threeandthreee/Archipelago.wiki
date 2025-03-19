@@ -1,1 +1,1 @@
-Welcome to the Archipelago wiki!
+Welcome to the LADX AP wiki!
